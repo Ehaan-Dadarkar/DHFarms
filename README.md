@@ -296,10 +296,6 @@ TheAlphonso/
 ├── supabase/
 │   └── migrations/
 │
-├── docs/
-│   ├── assets/
-│   ├── diagrams/
-│   └── screenshots/
 │
 └── README.md
 ```
