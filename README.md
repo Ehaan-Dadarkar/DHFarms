@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./docs/assets/banner.png" alt="VeriFace Banner" width="100%" />
+  <img src="./docs/assets/banner.png" alt="DH Farms Banner" width="100%" />
 </p>
 
 <h3 align="center">
-A browser-based facial attendance platform powered by real-time computer vision and local biometric verification.
+Premium Ratnagiri Alphonso mango ordering platform built for modern direct-to-customer commerce.
 </h3>
 
 <p align="center">
-  <a href="https://veriface-prod.vercel.app/">Live Demo</a> •
+  <a href="https://dhfarms.vercel.app/">Live Demo</a> •
   <a href="#features">Features</a> •
   <a href="#architecture">Architecture</a> •
   <a href="#screenshots">Screenshots</a> •
@@ -17,10 +17,11 @@ A browser-based facial attendance platform powered by real-time computer vision 
 <p align="center">
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![FaceAPI.js](https://img.shields.io/badge/FaceAPI.js-Computer%20Vision-black)
-![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?logo=tensorflow&logoColor=white)
-![IndexedDB](https://img.shields.io/badge/IndexedDB-Local%20Storage-black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-Backend-black?logo=express)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white)
 
 </p>
@@ -29,176 +30,160 @@ A browser-based facial attendance platform powered by real-time computer vision 
 
 # Live Demo
 
-### Production Deployment
+### Development Deployment
 
- https://veriface-prod.vercel.app/
+https://dhfarms.vercel.app/
 
-VeriFace is currently deployed as a live browser-based computer vision application using:
+DH Farms is currently deployed as a modern full-stack ecommerce platform using:
 - React + Vite frontend
-- face-api.js inference
-- TensorFlow.js
-- IndexedDB persistence
-- local biometric verification workflows
+- Express backend
+- Supabase database
+- multilingual ordering workflows
+- WhatsApp-assisted order confirmation system
 
 ---
 
-# What is VeriFace?
+# What is DH Farms?
 
-VeriFace is a browser-based facial attendance system designed for classrooms, academic institutions, and training environments.
+DH Farms is a premium direct-to-customer mango commerce platform focused on delivering authentic Ratnagiri Alphonso mangoes through a modern digital ordering experience.
 
-The platform uses real-time face recognition directly in the browser to:
-- enroll students
-- verify attendance
-- prevent duplicate check-ins
-- maintain attendance logs
-- provide analytics and audit trails
+The platform combines:
+- premium product presentation
+- multilingual customer workflows
+- operational order tracking
+- WhatsApp-assisted ordering
+- admin order management
+- delivery-aware commerce workflows
 
-Unlike traditional attendance systems that rely on manual input or QR-based verification, VeriFace focuses on:
-- biometric verification
-- local inference
-- offline-friendly workflows
-- real-time recognition
-- lightweight deployment
+into a lightweight commerce system designed for regional delivery operations.
 
-The entire recognition pipeline runs locally in the browser using face-api.js and IndexedDB without requiring a backend inference server.
+Instead of behaving like a generic ecommerce template, DH Farms was built around the workflow of a real farm business:
+- local deliveries
+- customer trust
+- operational simplicity
+- branded ordering experience
+- direct customer communication
 
----
-
-# Try It Yourself
-
-### Demo Credentials
-
-Admin Panel Password:
-
-```text
-admin123
-```
-
----
-
-### How VeriFace Works
-
-1. Open the live demo
-2. Enter the Registrar Portal
-3. Use the admin password
-4. Enroll a student using:
-   - webcam capture
-   - image upload
-5. Open the Scanner
-6. Scan the enrolled face
-7. Attendance is verified locally in the browser
-
----
-
-### Privacy & Local Storage
-
-VeriFace currently works entirely in the browser.
-
-This means:
-- face descriptors are stored locally
-- attendance records stay in your browser
-- no cloud biometric processing
-- no external face recognition API calls
-- no server-side face storage
-
-The system uses:
-- IndexedDB
-- browser-side inference
-- local descriptor matching
-
-for an offline-friendly and privacy-focused workflow.
+The goal was to create a platform that feels:
+> premium enough for customers, while remaining operationally practical for a real-world business.
 
 ---
 
 # Why I Built This
 
-Traditional attendance systems are often:
-- slow
-- easy to manipulate
-- dependent on manual verification
-- difficult to manage at scale
+Most small agricultural businesses still rely heavily on:
+- manual WhatsApp ordering
+- spreadsheets
+- phone calls
+- unstructured order tracking
 
-I wanted to explore how browser-based computer vision could be used to create a faster and more reliable attendance workflow without relying on heavy infrastructure or cloud-based face processing.
+This creates problems around:
+- delivery coordination
+- customer trust
+- order verification
+- operational visibility
+- scaling seasonal demand
 
-The goal was to build a system that:
-- performs real-time facial verification
-- works locally in the browser
-- minimizes setup complexity
-- maintains attendance integrity
-- feels modern and practical
+I wanted to build a system that modernizes direct farm sales while still preserving the simplicity and human interaction that local businesses depend on.
 
-VeriFace started as an experiment in browser-side face recognition and gradually evolved into a complete attendance management platform with analytics, audit logs, enrollment workflows, and biometric verification.
+DH Farms started as an experiment around premium ecommerce UX and gradually evolved into a logistics-aware ordering platform with multilingual support, operational tooling, and structured order workflows.
 
 ---
 
 # Features
 
-## Real-Time Face Recognition
+## Premium Mango Storefront
 
-VeriFace uses live webcam input and local facial descriptor matching for attendance verification.
+DH Farms provides a curated ecommerce experience focused on premium Alphonso mango sales.
 
 ### Features
-- Live webcam scanning
-- Real-time face detection
-- Browser-side facial recognition
-- Descriptor-based matching
-- Confidence verification
-- Duplicate attendance prevention
+- premium product catalog
+- curated product presentation
+- seasonal product ordering
+- responsive storefront
+- modern mobile-first UI
+- premium branding system
 
 ---
 
-## Student Enrollment System
+## Smart Cart & Checkout Workflow
 
-Students can be enrolled directly through webcam capture or uploaded images.
+The platform includes a complete customer ordering workflow.
 
 ### Features
-- Face registration
-- Image upload support
-- Descriptor generation
-- Student editing workflows
-- Student deletion and updates
-- Automatic matcher rebuilding
+- cart management
+- quantity adjustment
+- bulk order workflows
+- server-side pricing validation
+- structured checkout system
+- delivery fee calculation
 
 ---
 
-## Attendance Dashboard
+## Multilingual Ordering Experience
 
-The dashboard provides attendance analytics and tracking tools.
+DH Farms supports multilingual customer interaction for regional accessibility.
+
+### Supported Languages
+- English
+- Hindi
+- Hinglish
+- Marathi
 
 ### Features
-- Attendance totals
-- Recent check-ins
-- 7-day activity trends
-- Student enrollment counts
-- Attendance monitoring
-- Quick navigation workflows
+- localized UI
+- language persistence
+- multilingual navigation
+- multilingual checkout flow
+- first-visit language selection
 
 ---
 
-## Attendance Logs & Audit Trail
+## Order Tracking System
 
-VeriFace maintains searchable attendance history records.
+Customers can track their orders using branded order IDs.
 
 ### Features
-- Attendance history
-- Date-based filtering
-- Search functionality
-- Calendar filtering
-- CSV export
-- Audit trail workflows
+- branded tracking IDs
+- order-status timeline
+- delivery progress states
+- tracking lookup workflow
+- operational visibility
 
 ---
 
-## Admin Access System
+## WhatsApp Commerce Workflow
 
-The platform includes a lightweight admin workflow for managing records and enrollment operations.
+Instead of forcing complex account systems, DH Farms uses WhatsApp-assisted order confirmation workflows.
 
 ### Features
-- Admin authentication
-- Protected management workflows
-- Student management
-- Attendance oversight
-- Administrative navigation
+- automatic order summary generation
+- formatted WhatsApp handoff
+- customer order confirmation
+- operational communication workflow
+- lightweight commerce interaction
+
+Generated order summary includes:
+- order ID
+- customer name
+- delivery address
+- contact number
+- order total
+- ordered items
+
+---
+
+## Admin Operations Panel
+
+The platform includes operational tools for managing active orders.
+
+### Features
+- admin login system
+- order management dashboard
+- order search
+- order status updates
+- customer lookup
+- operational tracking tools
 
 ---
 
@@ -212,66 +197,53 @@ The platform includes a lightweight admin workflow for managing records and enro
 
 ---
 
-## Enrollment Pipeline
+## Ecommerce Order Pipeline
 
 <p align="center">
-  <img src="./docs/diagrams/Enrollment_Pipeline.png" alt="Enrollment Pipeline Diagram" width="100%" />
+  <img src="./docs/diagrams/ecommerce_order_pipeline.png" alt="Ecommerce Order Pipeline Diagram" width="100%" />
 </p>
 
 ---
 
-## Attendance Verification Pipeline
+## Admin Operations Workflow
 
 <p align="center">
-  <img src="./docs/diagrams/Attendance_Verification_Pipeline.png" alt="Attendance Verification Pipeline" width="100%" />
+  <img src="./docs/diagrams/Admin_Operations_Workflow.png" alt="Admin Operations Workflow Diagram" width="100%" />
 </p>
 
 ---
 
-## Face Recognition Pipeline
+# How Ordering Works
 
-<p align="center">
-  <img src="./docs/diagrams/Face_Recognition_Pipeline.png" alt="Face Recognition Pipeline Diagram" width="100%" />
-</p>
-
----
-
-# Face Recognition System
-
-The recognition system is powered by:
-- face-api.js
-- TensorFlow.js
-- Tiny Face Detector
-- Face Landmark 68
-- Face Recognition models
-
-The workflow operates entirely inside the browser.
-
-### Recognition Workflow
-
-- Webcam frames are captured using `getUserMedia`
-- A face descriptor is generated from the detected face
-- The descriptor is matched against locally stored student descriptors
-- Attendance is verified using distance threshold matching
-- Verified students are logged into attendance records
-
-The matcher architecture rebuilds automatically whenever:
-- a student is added
-- student data changes
-- descriptors are updated
-- students are removed
+```text
+Customer Browses Products
+            ↓
+Adds Products To Cart
+            ↓
+Checkout & Delivery Selection
+            ↓
+Server-Side Pricing Validation
+            ↓
+Order Stored In Supabase
+            ↓
+Branded Order ID Generated
+            ↓
+WhatsApp Order Confirmation
+            ↓
+Customer Tracks Order Status
+```
 
 ---
 
 # Key Engineering Highlights
 
-- Built browser-side biometric inference using face-api.js
-- Implemented real-time descriptor matching and confidence evaluation
-- Designed local-first attendance persistence using IndexedDB
-- Added duplicate attendance prevention using composite indexing
-- Built enrollment and editing workflows with automatic matcher rebuilding
-- Implemented attendance analytics and CSV export workflows
-- Managed webcam lifecycle handling and React StrictMode cleanup behavior
+- Built a logistics-aware ecommerce workflow instead of a generic storefront
+- Implemented server-authoritative pricing and delivery calculations
+- Designed multilingual customer flows using lightweight localization architecture
+- Built branded order ID generation and tracking workflows
+- Developed operational admin tooling for real-world order management
+- Implemented WhatsApp-assisted commerce flows for simplified customer interaction
+- Built responsive mobile-first ecommerce UI optimized for regional users
 
 ---
 
@@ -279,52 +251,56 @@ The matcher architecture rebuilds automatically whenever:
 
 ## Frontend
 - React 19
+- TypeScript
 - Vite
 - Tailwind CSS
-- GSAP
-- Lucide React
-- Recharts
+- Zustand
+- Framer Motion
+- React Router
 
 ---
 
-## Computer Vision
-- face-api.js
-- TensorFlow.js
-- Tiny Face Detector
-- Face Landmark 68
-- Face Recognition Models
+## Backend
+- Node.js
+- Express.js
+- Zod Validation
+- REST APIs
 
 ---
 
-## Storage & Persistence
-- IndexedDB
-- Dexie.js
-- UUID
+## Database & Infrastructure
+- Supabase
+- PostgreSQL
+- Vercel
+- Cookie-based admin authentication
 
 ---
 
 # Repository Structure
 
 ```bash
-veriface/
+TheAlphonso/
+│
+├── api/
+│   └── index.ts
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── store/
+│   ├── locales/
+│   ├── lib/
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── supabase/
+│   └── migrations/
 │
 ├── docs/
 │   ├── assets/
 │   ├── diagrams/
 │   └── screenshots/
 │
-├── public/
-│   └── models/
-│
-├── src/
-│   ├── components/
-│   ├── lib/
-│   ├── pages/
-│   ├── App.jsx
-│   └── main.jsx
-│
-├── package.json
-├── vite.config.js
 └── README.md
 ```
 
@@ -332,150 +308,151 @@ veriface/
 
 # Screenshots
 
-## Home Screen
+## Homepage
 
 <p align="center">
-  <img src="./docs/screenshots/home.png" alt="Home Screen" width="100%" />
+  <img src="./docs/screenshots/home.png" alt="Homepage Screenshot" width="100%" />
 </p>
 
 ---
 
-## Live Face Scanner
+## Product Experience
 
 <p align="center">
-  <img src="./docs/screenshots/scanner.png" alt="Scanner Screenshot" width="100%" />
+  <img src="./docs/screenshots/product.png" alt="Product Screenshot" width="100%" />
 </p>
 
 ---
 
-## Student Enrollment System
+## Cart & Checkout
 
 <p align="center">
-  <img src="./docs/screenshots/student_enrollment.png" alt="Student Enrollment Screenshot" width="100%" />
+  <img src="./docs/screenshots/cart.png" alt="Cart Screenshot" width="100%" />
 </p>
 
 ---
 
-## Attendance Dashboard
+## Admin Operations Panel
 
 <p align="center">
-  <img src="./docs/screenshots/dashboard.png" alt="Dashboard Screenshot" width="100%" />
+  <img src="./docs/screenshots/admin.png" alt="Admin Screenshot" width="100%" />
 </p>
 
 ---
 
-## Attendance Logs
+# Delivery System
 
-<p align="center">
-  <img src="./docs/screenshots/attendance-logs.png" alt="Attendance Logs Screenshot" width="100%" />
-</p>
+DH Farms uses a regional delivery model focused around:
+- Panvel
+- Kharghar
+- Taloja
+- Navi Mumbai
+- Mumbai
 
----
+The pricing engine dynamically calculates:
+- delivery fees
+- free-delivery eligibility
+- regional operational costs
 
-# Data Model
-
-## Student Records
-
-Stored student data includes:
-- student name
-- student ID
-- face descriptors
-- enrollment timestamps
-- stored photo data
+This makes the platform feel operationally realistic rather than using generic flat-rate ecommerce shipping.
 
 ---
 
-## Attendance Records
+# Multilingual System
 
-Attendance records store:
-- student identity
-- attendance timestamp
-- attendance date
-- attendance history
+The platform includes lightweight multilingual support using localized JSON-based translations.
 
-The system also uses composite indexing to prevent duplicate attendance submissions for the same student on the same day.
+### Current Languages
+- English
+- Hindi
+- Hinglish
+- Marathi
+
+The system persists language selection locally and adapts the customer experience for regional accessibility.
 
 ---
 
 # Engineering Challenges
 
-## Browser-Based Computer Vision
+## Server-Side Pricing Consistency
 
-One of the biggest challenges was implementing real-time facial recognition entirely inside the browser while maintaining acceptable performance and responsiveness.
+One of the biggest challenges was ensuring pricing calculations remained authoritative and tamper-resistant while still giving users real-time cart feedback.
 
 This required:
-- optimized model loading
-- lightweight inference workflows
-- efficient descriptor matching
-- webcam lifecycle management
+- centralized pricing logic
+- delivery-zone calculations
+- consistent subtotal validation
+- server-side total verification
 
 ---
 
-## Descriptor Matching & Verification
+## WhatsApp-Based Commerce Flow
 
-The system uses descriptor-based identity matching instead of image comparison.
+Instead of forcing customers through complex ecommerce account systems, DH Farms uses a lightweight WhatsApp-assisted ordering workflow.
 
-Challenges included:
-- handling recognition confidence
-- preventing false positives
-- rebuilding matcher state after edits
-- managing recognition consistency across sessions
+The challenge was creating:
+- structured order formatting
+- operationally useful order summaries
+- branded confirmation workflows
+- seamless customer handoff
 
----
-
-## Local-First Persistence
-
-Instead of relying on cloud infrastructure, VeriFace stores attendance and biometric metadata locally using IndexedDB.
-
-This introduced challenges around:
-- data consistency
-- browser persistence
-- migration workflows
-- matcher synchronization
+while still maintaining a premium ecommerce experience.
 
 ---
 
-## Webcam Lifecycle Handling
+## Responsive Ecommerce UX
 
-Managing webcam streams inside React introduced issues around:
-- stream cleanup
-- React StrictMode double mounting
-- memory leaks
-- camera reinitialization
+The platform was designed mobile-first because most target customers are expected to use smartphones for ordering.
 
-The scanner system includes cleanup and lifecycle handling to keep the camera stable across navigation and re-renders.
+This required:
+- responsive cart flows
+- optimized checkout UX
+- compact navigation systems
+- multilingual layout handling
 
 ---
 
-# Limitations & Future Improvements
+## Operational Order Management
 
-Current limitations:
-- no liveness detection
-- single-face recognition only
-- local browser storage only
-- no cloud synchronization
-- no backend authentication layer
+The admin system needed to remain lightweight while still supporting:
+- order tracking
+- delivery updates
+- customer lookup
+- operational workflows
 
-Planned improvements:
-- backend synchronization
-- multi-device support
-- liveness detection
-- role-based access control
-- cloud attendance backup
-- multi-face detection
-- deployment-ready infrastructure
+without turning the platform into an overly complex enterprise dashboard.
+
+---
+
+# Future Improvements
+
+- payment gateway integration
+- invoice/PDF generation
+- inventory management
+- automated delivery notifications
+- analytics dashboard improvements
+- real-time order updates
+- customer accounts
+- delivery partner workflows
+- warehouse/inventory tooling
 
 ---
 
 # Project Positioning
 
-VeriFace is best positioned as:
-- a browser-based computer vision platform
-- an educational technology system
-- a biometric attendance solution
-- a real-time facial verification project
+DH Farms is best positioned as:
+- a premium direct-to-customer commerce platform
+- a logistics-enabled ecommerce workflow system
+- a regional delivery ordering platform
+- a modern agricultural commerce product
 
-The strongest technical aspect of the project is the implementation of local biometric inference and descriptor matching directly inside the browser without relying on cloud AI services.
+The strongest aspect of the project is how it combines:
+- premium ecommerce UX
+- operational delivery logic
+- multilingual workflows
+- lightweight business tooling
+
+into a system that feels practical for a real-world business instead of a generic ecommerce demo.
 
 ---
 
@@ -483,12 +460,12 @@ The strongest technical aspect of the project is the implementation of local bio
 
 > Active Development
 
-VeriFace continues evolving with improvements across:
-- recognition accuracy
-- attendance workflows
-- local inference performance
-- analytics
-- biometric verification systems
+DH Farms continues evolving with ongoing improvements across:
+- delivery workflows
+- order operations
+- multilingual UX
+- mobile responsiveness
+- commerce infrastructure
 
 ---
 
